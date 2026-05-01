@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Ducks in the Garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen" class="screen" style="background-image: url('garden.png');">
+    <div class="menu-buttons" style="bottom: 8%;">
+        <div class="menu-btn" id="startBtn">
+            <img src="start.png" alt="Start">
+        </div>
+    </div>
+</div>
+
+<div id="tutorialScreen" class="screen hidden" style="background-image: url('tutorial.png'); cursor: pointer;"></div>
+
+<div id="menuScreen" class="screen hidden" style="background-image: url('garden.png');">
+    <div class="menu-buttons">
+        <div class="menu-btn" id="easyBtn"><img src="easy.png"></div>
+        <div class="menu-btn" id="mediumBtn"><img src="medium.png"></div>
+        <div class="menu-btn" id="hardBtn"><img src="hard.png"></div>
+    </div>
+</div>
+
+<div id="gameScreen" class="screen hidden" style="background-image: url('lake.png');">
+    <div class="game-container">
+        <div class="score-panel" id="scoreLabel">Puntos: 0</div>
+        <div class="timer-panel" id="timerLabel">Tiempo: 0s</div>
+        <div id="gridContainer" class="grid"></div>
+    </div>
+</div>
+
+<!-- 🔥 RESULTADOS MODIFICADO -->
+<div id="resultsScreen" class="screen hidden" style="background-image: url('final.png');">
+
+    <!-- puntaje arriba -->
+    <div id="playerResult" class="player-result"></div>
+
+    <!-- podio -->
+    <div class="podium">
+        <div class="podium-row" id="firstPlace">1</div>
+        <div class="podium-row" id="secondPlace">2</div>
+        <div class="podium-row" id="thirdPlace">3</div>
+    </div>
+
+    <div class="result-buttons">
+        <div class="result-btn" id="replayBtn"><img src="replay.png"></div>
+        <div class="result-btn" id="homeBtn"><img src="home.png"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
